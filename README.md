@@ -1,47 +1,42 @@
 # Hi, I'm Auchitya Singh
 
-I build data science, machine learning, and AI engineering projects with a focus on practical systems, strong problem-solving, and production-style execution.
+Data Science | Python, SQL, Machine Learning & Analytics
 
-## Role
+I build practical data science, machine learning, and applied AI projects with a focus on problem-solving, clear documentation, and production-minded execution.
 
-- Aspiring AI Engineer and Data Scientist
-- Interested in Retrieval-Augmented Generation, forecasting, recommendation systems, and applied machine learning
-- Focused on building projects that are interview-ready, well-documented, and deployable
-
-## Skills
+## What I Work On
 
 - Python, SQL, pandas, scikit-learn
-- Machine Learning, Forecasting, Customer Analytics
-- RAG, FAISS, Sentence Transformers, Hugging Face, OpenAI-compatible workflows
-- Streamlit, FastAPI, notebook-based experimentation
-- Data cleaning, feature engineering, model evaluation, explainability
+- Machine learning, forecasting, recommendation systems, and customer analytics
+- RAG, FAISS, sentence transformers, and LLM-powered applications
+- Data cleaning, feature engineering, model evaluation, and visualization
 
 ## Featured Projects
 
-- [RAG Project](https://github.com/CosmicAuchitya/rag-project)
-  End-to-end RAG system with local and OpenAI-compatible modes, FAISS retrieval, video transcription, and Streamlit support.
+- [RAG Project](https://github.com/CosmicAuchitya/rag-project)  
+  End-to-end retrieval-augmented generation workflow with local and OpenAI-compatible modes, FAISS retrieval, and Streamlit support.
 
-- [Customer Churn](https://github.com/CosmicAuchitya/customer_churn)
-  Machine learning project focused on churn prediction and customer behavior analysis.
+- [Customer Churn](https://github.com/CosmicAuchitya/customer_churn)  
+  Churn prediction project focused on identifying at-risk customers and analyzing key business drivers.
 
-- [Product Recommendation Engine](https://github.com/CosmicAuchitya/productRecEng)
-  Recommendation system project for personalized product suggestions.
+- [Customer Segmentation RFM](https://github.com/CosmicAuchitya/Customer-Segmentation-RFM)  
+  Customer segmentation using RFM analysis and K-Means clustering for actionable business insights.
 
-- [Customer Segmentation RFM](https://github.com/CosmicAuchitya/Customer-Segmentation-RFM)
-  Customer segmentation project using RFM analysis for business insights.
+- [PLG Funnel Analysis](https://github.com/CosmicAuchitya/PLG_Funnel_Analysis)  
+  SQL-based product funnel analysis for measuring conversion, drop-off points, and growth opportunities.
 
-- [PLG Funnel Analysis](https://github.com/CosmicAuchitya/PLG_Funnel_Analysis)
-  Product-led growth funnel analysis project using data-driven evaluation.
+- [Product Recommendation Engine](https://github.com/CosmicAuchitya/productRecEng)  
+  Recommendation system project for delivering more relevant product suggestions.
 
-- [Weather Forecasting](https://github.com/CosmicAuchitya/weather_forcasting)
-  Forecasting-focused project for predictive weather analysis.
+- [Weather Forecasting](https://github.com/CosmicAuchitya/weather_forcasting)  
+  Forecasting project focused on trend analysis and predictive modeling.
 
 ## Current Focus
 
-- Building portfolio-quality AI and machine learning projects
-- Improving production thinking in model pipelines and deployment flows
-- Strengthening GitHub presentation for interviews and hiring reviews
+- Building recruiter-ready portfolio projects in data science and machine learning
+- Improving end-to-end project execution, documentation, and deployment thinking
+- Strengthening analytics, ML, and applied AI problem-solving through hands-on work
 
-## Portfolio Note
+## Goal
 
-This GitHub is organized to showcase practical work in AI, machine learning, analytics, and real-world project execution. Each repository reflects a hands-on approach to problem solving, experimentation, and implementation.
+This GitHub is organized to showcase practical work in data science, analytics, machine learning, and applied AI through projects that are clear, relevant, and interview-ready.
